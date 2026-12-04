@@ -58,7 +58,8 @@ My research focuses on understanding the relationships between **processing, mic
 
 - [Google Scholar](https://scholar.google.com/citations?user=g8RQ1GqAAAAJ)
 - [ORCID](https://orcid.org/0000-0002-2317-501X)
-- [Curriculum Vitae](https://bit.ly/PremAnanthKaruppasamy)
+- [Short CV (GitHub)](CV.md)
+- [Portfolio](https://bit.ly/PremAnanthKaruppasamy)
 
 ### 🤝 Collaboration
 
