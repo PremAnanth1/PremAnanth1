@@ -59,6 +59,12 @@ At New Mexico State University, my postdoctoral research focuses on:
 - **Research Assistant Professor, Materials and 3D Printing**, Kalasalingam Academy of Research and Education, India | 2020–2023
 - **Postdoctoral Researcher, Additive Manufacturing**, Southern University of Science and Technology (SUSTech), China | 2018–2020
 
+## Official Website
+
+- [Professional Profile](https://premananth1.github.io/PremAnanth1/)
+- [Research & Projects](https://premananth1.github.io/PremAnanth1/research.html)
+- [Selected Publications](https://premananth1.github.io/PremAnanth1/publications.html)
+
 ## Academic & Professional Profiles
 
 - [Google Scholar](https://scholar.google.com/citations?user=g8RQ1GgAAAAJ&hl=en)
